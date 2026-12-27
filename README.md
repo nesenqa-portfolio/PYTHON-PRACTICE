@@ -1,44 +1,48 @@
-# Python Programming Portfolio
+# Portafolio de programación en Python
 
-**Néstor Enrique Quispe Apaza** · Mechatronics Engineering · Universidad de Tarapacá, Chile
+**Néstor Enrique Quispe Apaza** · Ingeniería Mecatrónica · Universidad de Tarapacá, Chile
 
-A collection of 13 small Python programs developed to practice programming fundamentals, numerical problem solving, interactive command-line applications and data organization. The projects progress from basic calculations to stateful programs involving user interaction, collections, scoring and random simulation.
+[🇬🇧 Read in English](README.en.md)
 
-## Project index
+Una colección de 13 pequeños programas que desarrollé para practicar los fundamentos de Python, resolver problemas numéricos y crear aplicaciones interactivas desde la terminal. Los ejercicios progresan desde cálculos básicos hasta programas con manejo de datos, decisiones, puntuaciones y simulaciones aleatorias.
 
-### Numerical computing and general utilities
+> **Nota personal:** Si alguna parte del código te parece un poco *silly*, es porque me divertí haciéndola. Los programas originales los escribí a mano, no los generó una IA. Decidí conservar mis comentarios y mensajes tal como surgieron mientras aprendía, con todo y mi sentido del humor.
 
-| # | Project | Skills demonstrated |
+## Índice de proyectos
+
+### Cálculo y utilidades
+
+| # | Proyecto | Habilidades practicadas |
 |---|---|---|
-| 01 | [Arithmetic calculator](Python/Project_1_Calculator/calculator.py) | Arithmetic, conditional logic and formatted output |
-| 02 | [Mass unit converter](Python/Project_2_weight/weight_cinverter.py) | Unit conversion, numerical precision and user input |
-| 03 | [Temperature converter](Python/Project_3_F_to_C/hot_n_cold.py) | Celsius/Fahrenheit calculations and branching |
-| 04 | [Email address parser](Python/Project_4_email_slice/email_si.py) | String slicing and delimiter-based parsing |
-| 05 | [Compound interest calculator](Python/Project_5_money_compound_yeah/compound_interest_moneymoney.py) | Exponentiation, numeric validation and loops |
-| 06 | [Countdown timer](Python/Project_6_contdown/countdown.py) | Time decomposition, iteration and the standard library |
+| 01 | [Calculadora](Python/Project_1_Calculator/calculator.py) | Aritmética, condicionales y formato de salida |
+| 02 | [Conversor de unidades de masa](Python/Project_2_weight/weight_cinverter.py) | Conversión de unidades y precisión numérica |
+| 03 | [Conversor de temperatura](Python/Project_3_F_to_C/hot_n_cold.py) | Conversión Celsius/Fahrenheit y condicionales |
+| 04 | [Analizador de correo electrónico](Python/Project_4_email_slice/email_si.py) | Manipulación de cadenas y separación de texto |
+| 05 | [Calculadora de interés compuesto](Python/Project_5_money_compound_yeah/compound_interest_moneymoney.py) | Exponenciación, bucles y validación numérica |
+| 06 | [Temporizador de cuenta regresiva](Python/Project_6_contdown/countdown.py) | Descomposición del tiempo e iteración |
 
-### Interactive applications
+### Aplicaciones interactivas
 
-| # | Project | Skills demonstrated |
+| # | Proyecto | Habilidades practicadas |
 |---|---|---|
-| 07 | [Shopping list and cost calculator](Python/Project_7_mercado_list/list.py) | Lists, quantity calculations and iteration with `zip` |
-| 08 | [Physics quiz](Python/Project_8_preguntados/quiz.py) | Tuples, multiple-choice questions, state and scoring |
-| 09 | [Point-of-sale console prototype](Python/Project_9_menu_for_larah/concession_program.py) | Dictionaries, menu lookup, shopping cart and receipt calculations |
+| 07 | [Lista de compras y cálculo de costos](Python/Project_7_mercado_list/list.py) | Listas, cantidades, subtotales y `zip` |
+| 08 | [Quiz de física](Python/Project_8_preguntados/quiz.py) | Tuplas, preguntas, puntuación y retroalimentación |
+| 09 | [Prototipo de punto de venta](Python/Project_9_menu_for_larah/concession_program.py) | Diccionarios, menú, carrito y total de compra |
 
-### Games and algorithmic exercises
+### Juegos y ejercicios de algoritmos
 
-| # | Project | Skills demonstrated |
+| # | Proyecto | Habilidades practicadas |
 |---|---|---|
-| 10 | [Number guessing game](Python/Project_10_numguesser/guessing_numeros.py) | Random number generation, loops, validation and feedback |
-| 11 | [Rock-paper-scissors](Python/Project_11_piedra_papel_tijera/yankenpo.py) | Conditional rules, random choices and replay state |
-| 12 | [Board-game dice simulator](Python/Project_12_boardgame_time/monopoly.py) | Random sampling, dictionaries and Unicode terminal graphics |
-| 13 | [Substitution cipher exercise](Python/Project_13_secrets/secrets.py) | Character mapping, permutations and reversible transformations; educational only, not secure encryption |
+| 10 | [Juego de adivinar números](Python/Project_10_numguesser/guessing_numeros.py) | Números aleatorios, bucles, validación y pistas |
+| 11 | [Piedra, papel o tijera](Python/Project_11_piedra_papel_tijera/yankenpo.py) | Lógica condicional, aleatoriedad y estado del juego |
+| 12 | [Simulador de dados](Python/Project_12_boardgame_time/monopoly.py) | Muestreo aleatorio, diccionarios y gráficos Unicode en terminal |
+| 13 | [Ejercicio de cifrado por sustitución](Python/Project_13_secrets/secrets.py) | Mapeo de caracteres y permutaciones; ejercicio educativo, no cifrado seguro |
 
-For examples, implementation notes and potential improvements, see [Technical project notes](docs/PROJECTS.md).
+Para ejemplos, detalles de implementación y posibles mejoras, consulta las [notas técnicas](docs/PROJECTS.md).
 
-## How to run
+## Cómo ejecutar los programas
 
-All current scripts use Python's standard library; no third-party packages are imported. Install Python 3, clone the repository, and run a script from the repository root:
+Los scripts utilizan únicamente la biblioteca estándar de Python; no importan paquetes externos. Instala Python 3, clona el repositorio y ejecuta cada programa desde la raíz:
 
 ```bash
 git clone https://github.com/nesenqa-portfolio/PYTHON-PRACTICE.git
@@ -46,7 +50,7 @@ cd PYTHON-PRACTICE
 python Python/Project_1_Calculator/calculator.py
 ```
 
-Other useful starting points:
+Otros ejemplos:
 
 ```bash
 python Python/Project_8_preguntados/quiz.py
@@ -54,19 +58,17 @@ python Python/Project_9_menu_for_larah/concession_program.py
 python Python/Project_12_boardgame_time/monopoly.py
 ```
 
-Some prompts are in Spanish, reflecting the original exercises. They are interactive scripts intended to be executed separately.
+## Alcance y evolución
 
-## Scope and progression
+Son proyectos educativos de terminal, no aplicaciones listas para producción. Reflejan mi progreso desde la sintaxis básica hasta la resolución de problemas prácticos de ingeniería y negocios. Algunos programas iniciales esperan entradas válidas; la gestión de errores y las pruebas automatizadas son aspectos que puedo seguir mejorando.
 
-These projects are educational command-line prototypes, not production-ready applications. They document the transition from basic Python syntax to more structured engineering and business-oriented problem solving. Certain early scripts expect valid input; error handling and automated tests remain areas for future improvement.
+## Proyectos relacionados
 
-## Related projects
+- [Machine Learning & Computer Vision Portfolio](https://github.com/nesenqa-portfolio/MACHINE-LEARNING-PROJECTS): optimización numérica, redes neuronales y clasificación de imágenes.
+- [Investigación en monitoreo ambiental (CEI 2026)](https://github.com/nesenqa-portfolio/RESEARCH-CEI-2026): registro de datos GNSS e instrumentación embebida.
 
-- [Machine Learning & Computer Vision Portfolio](https://github.com/nesenqa-portfolio/MACHINE-LEARNING-PROJECTS) — numerical optimization, neural networks and image classification.
-- [Environmental Monitoring Research (CEI 2026)](https://github.com/nesenqa-portfolio/RESEARCH-CEI-2026) — GNSS data logging and embedded instrumentation.
-
-## Author
+## Autor
 
 **Néstor Enrique Quispe Apaza**  
-Mechatronics Engineering · Universidad de Tarapacá, Chile  
-[GitHub profile](https://github.com/nesenqa-portfolio)
+Ingeniería Mecatrónica · Universidad de Tarapacá, Chile  
+[Perfil de GitHub](https://github.com/nesenqa-portfolio)
